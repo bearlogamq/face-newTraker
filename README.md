@@ -3,7 +3,7 @@
 Настольное приложение bearlogamq для управления 3D-персонажем в ASCII с веб-камеры. Персонаж повторяет повороты головы, взгляд и мимику. Фон реагирует на эффекты. Если добавлено видео, оно воспроизводится по кругу.
 
 ## Запуск на Windows
-
+<img width="1920" height="935" alt="image" src="https://github.com/user-attachments/assets/7797f202-6b2d-4c5b-b812-1b3c6d3241c3" />
 1. Установи 64-битный Python 3.13 и добавь его в PATH. Для отрисовки 3D-модели нужна поддержка OpenGL 3.3.
 2. Открой папку проекта и запусти **run.bat**. Для установки зависимостей при первом запуске нужен интернет.
 3. Разреши настольным приложениям доступ к камере в настройках Windows.
@@ -23,5 +23,4 @@
 - [backgrounds](backgrounds/README.md) описывает замену зацикленного видеофона.
 - **models/reference-character.blend** — редактируемая сцена Blender. Приложение загружает **models/reference-character.glb**. Чтобы применить правки из Blender, экспортируй модель с ключами мимики в этот GLB.
 - Лицензия MediaPipe находится в [models/LICENSE-MediaPipe.txt](models/LICENSE-MediaPipe.txt).
-- <img width="1920" height="935" alt="image" src="https://github.com/user-attachments/assets/7797f202-6b2d-4c5b-b812-1b3c6d3241c3" />
 
