@@ -23,3 +23,5 @@
 - [backgrounds](backgrounds/README.md) описывает замену зацикленного видеофона.
 - **models/reference-character.blend** — редактируемая сцена Blender. Приложение загружает **models/reference-character.glb**. Чтобы применить правки из Blender, экспортируй модель с ключами мимики в этот GLB.
 - Лицензия MediaPipe находится в [models/LICENSE-MediaPipe.txt](models/LICENSE-MediaPipe.txt).
+- <img width="1920" height="935" alt="image" src="https://github.com/user-attachments/assets/7797f202-6b2d-4c5b-b812-1b3c6d3241c3" />
+
